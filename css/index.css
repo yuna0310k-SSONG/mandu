@@ -1,0 +1,63 @@
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+
+  gap: 600px;
+  font-family: "OngleipKonkon";
+}
+h1 {
+  font-weight: 700;
+  font-size: 15px;
+  color: rgb(138, 137, 137);
+  opacity: 0.8;
+
+  margin: 100px;
+
+  animation: text-focus-in 1s;
+}
+span {
+  font-size: 16px;
+  color: rgb(148, 146, 146);
+  animation: text-focus-in 1s;
+  animation-delay: 3s;
+}
+img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+@-webkit-keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+    filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+    filter: blur(0px);
+    opacity: 1;
+  }
+}
+@keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+    filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+    filter: blur(0px);
+    opacity: 1;
+  }
+}
+@font-face {
+  font-family: "OngleipKonkon";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2412-1@1.0/Ownglyph_corncorn-Rg.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
